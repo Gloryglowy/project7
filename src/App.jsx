@@ -57,7 +57,7 @@ export default function App() {
         </div>
       )}
      <div className='footer'>
-        <p>Copyright@Varshika Reddy</p>
+        <p>Copyright@K.Glory</p>
     </div>
     </div>
   )
